@@ -25,6 +25,20 @@ php artisan serve
 | /packages| GET| nem | read | Csomagolások lekérdezése |
 | /create | POST | nem | create | Csomagolás létrehozása| 
 
+| Végpont | Metódus | Auth | CRUD | Leírás |
+|-|-|-|-|-|
+| /types | GET | nem | read | Típusok lekérdezése |
+| /newtype | POST | nem | create | Új típus felvétele |
+| /updatetype/{id} | PUT | nem | create | Típus módosítása |
+| /deletetype/{id} | DELETE | nem | Típus törlése |
+
+| Végpont | Metódus | Auth | CRUD | Leírás |
+|-|-|-|-|-|
+| /packages | GET | nem | read | Csomagok lekérdezése |
+| /newpackage | POST | nem | create | Új csomag felvétele |
+| /updatepackage/{id} | PUT | nem | create | Csomag módosítása |
+| /deletepackage/{id} | DELETE | nem | Csomag törlése |
+
 ## Italok kezelése
 
 ### Italok lekérdezés
@@ -46,5 +60,9 @@ A következő mezőket kell megadni:
 * drink 
 * amount 
 * price
-* type_id 
-* package_id
+* type - létező típusnév megadása kötelező
+* package - létező csomagnév megadása kötelező
+
+## Típusok kezelése
+
+## Csomagok kezelése
